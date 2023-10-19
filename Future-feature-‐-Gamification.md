@@ -1,0 +1,2 @@
+I've thought a lot about gamification, and whether it could be used to help people learn about Solid. And recently, I was inspired by reading this article: [A new method will allow people to learn programming by playing
+](https://phys.org/news/2023-10-method-people-playing.html)
